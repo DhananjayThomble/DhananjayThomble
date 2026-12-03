@@ -81,30 +81,28 @@ Structured AI-assisted software delivery using specialised agent roles, issue tr
 
 <div align="center">
 
-<a href="https://github.com/DhananjayThomble">
-  <img alt="GitHub statistics: stars, commits, pull requests, issues and contributions" width="49%" src="https://github-readme-sand.vercel.app/api?username=DhananjayThomble&amp;theme=transparent&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true" />
-</a>
-<a href="https://github.com/DhananjayThomble?tab=repositories">
-  <img alt="Most used languages in indexed repositories" width="40%" src="https://github-readme-sand.vercel.app/api/top-langs/?username=DhananjayThomble&amp;theme=transparent&amp;hide_border=true&amp;layout=compact&amp;hide=CSS,HTML,Blade" />
-</a>
+[![Public GitHub engineering activity](assets/github-activity.svg)](https://github.com/pulls?q=is%3Apr+author%3ADhananjayThomble+is%3Apublic)
 
-<a href="https://github.com/DhananjayThomble">
-  <img alt="GitHub contribution streak" width="75%" src="https://streak-stats.demolab.com/?user=DhananjayThomble&amp;theme=transparent&amp;hide_border=true" />
+<a href="https://github.com/DhananjayThomble?tab=repositories">
+  <img alt="Most used languages in indexed repositories" width="48%" src="https://github-readme-sand.vercel.app/api/top-langs/?username=DhananjayThomble&amp;theme=github_dark&amp;hide_border=false&amp;layout=compact&amp;hide=CSS,HTML,Blade" />
+</a>
+<a href="https://github.com/DhananjayThomble#contribution-activity">
+  <img alt="GitHub contribution streak" width="48%" src="https://streak-stats.demolab.com/?user=DhananjayThomble&amp;theme=github-dark-blue&amp;hide_border=false" />
 </a>
 
 [![Pull requests](https://img.shields.io/badge/Explore_Pull_Requests-8250DF?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3ADhananjayThomble)
-[![Contributions](https://img.shields.io/badge/Contribution_Activity-2DA44E?style=flat-square&logo=github)](https://github.com/DhananjayThomble#contribution-activity)
+[![Contributions and commits](https://img.shields.io/badge/Contribution_%26_Commit_Activity-2DA44E?style=flat-square&logo=github)](https://github.com/DhananjayThomble#contribution-activity)
 [![Repositories](https://img.shields.io/badge/Explore_Repositories-24292F?style=flat-square&logo=github)](https://github.com/DhananjayThomble?tab=repositories)
 
 </div>
 
-*Dynamic cards reflect data available to their third-party providers; they may be cached or omit private activity.*
+*The activity card is a dated snapshot of public GitHub search results. Language and streak cards are provided by external services and may omit private activity. See the native contribution graph for commit history.*
 
 ## 🏆 GitHub achievements
 
 <div align="center">
 
-[![GitHub trophies](https://github-profile-trophy.vercel.app/?username=DhananjayThomble&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=2&column=4)](https://github.com/DhananjayThomble)
+[![Public engineering milestones](assets/github-achievements.svg)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ADhananjayThomble+is%3Apublic)
 
 </div>
 
