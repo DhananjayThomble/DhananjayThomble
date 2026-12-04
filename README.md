@@ -85,15 +85,13 @@ Structured AI-assisted software delivery using specialised agent roles, issue tr
 
 ## 📊 GitHub activity
 
-[![Dhananjay Thomble’s GitHub statistics, including commits and pull requests](https://github-readme-sand.vercel.app/api?username=DhananjayThomble&show_icons=true)](https://github.com/DhananjayThomble#contribution-activity)
+[![Public GitHub engineering activity](assets/github-activity.svg)](https://github.com/pulls?q=is%3Apr+author%3ADhananjayThomble+is%3Apublic)
 
 [![Most-used languages by code volume in indexed repositories](https://github-readme-sand.vercel.app/api/top-langs/?username=DhananjayThomble&layout=compact)](https://github.com/DhananjayThomble?tab=repositories)
 
 [![Current and longest GitHub contribution streaks](https://streak-stats.demolab.com/?user=DhananjayThomble)](https://github.com/DhananjayThomble#contribution-activity)
 
 <div align="center">
-
-[![Public GitHub engineering activity](assets/github-activity.svg)](https://github.com/pulls?q=is%3Apr+author%3ADhananjayThomble+is%3Apublic)
 
 [![Public repository language counts](assets/repository-languages.svg)](https://github.com/search?q=user%3ADhananjayThomble+is%3Apublic+fork%3Afalse&type=repositories)
 
@@ -103,7 +101,7 @@ Structured AI-assisted software delivery using specialised agent roles, issue tr
 
 </div>
 
-*The stats, language mix and streak above are served by external widgets. The repository-hosted cards include their snapshot dates. The language chart counts public, non-fork repositories by primary language. The activity card counts public search results. See GitHub’s contribution graph for commit history.*
+*The language mix and streak are served by external widgets. The repository-hosted cards include their snapshot dates. The language chart counts public, non-fork repositories by primary language. The activity card counts public search results. See GitHub’s contribution graph for commit history.*
 
 ## 🏆 GitHub trophies and milestones
 
