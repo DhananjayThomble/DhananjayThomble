@@ -4,7 +4,7 @@
   <strong>Senior Software Engineer · Technical Lead · Open-Source Builder</strong>
 </p>
 
-<p align="center">Building SaaS products, backend systems, cloud infrastructure and AI-assisted engineering workflows.</p>
+<p align="center">I help SaaS teams modernise legacy backends, integrate payments and ship changes they can operate on AWS.</p>
 
 <div align="center">
 
@@ -17,11 +17,13 @@
 
 </div>
 
-## 💫 About me
+## What I work on
 
-I'm a hands-on software engineer and technical lead focused on building maintainable software, modernising legacy systems and developing cloud-based SaaS products. My work combines full-stack development, backend architecture, AWS infrastructure, engineering leadership and agentic software development.
+At OneGreenDiary, I lead engineering work on ClassJuggler and RisePOS. On ClassJuggler, I designed the roadmap from PHP and SOAP to NestJS and React on AWS. The migration is in progress, alongside maintenance of the existing platform. On RisePOS, I coordinate changes across the Angular web app, Android clients and Node.js backend, including kitchen order tickets and e-commerce integrations.
 
-I enjoy turning complex requirements into practical technical solutions — from MVPs and API integrations to real-time systems, cloud deployments and structured AI-assisted engineering.
+I also help engineers use AI for implementation and pull-request review. The part I own as a lead is deciding what should change, what evidence the reviewer needs, and when a change is ready to ship.
+
+For a scoped engagement, I can map the first stage of a legacy migration, integrate a payment provider, or build and deploy a Node.js API. [Discuss a project on Upwork](https://www.upwork.com/freelancers/~01fed28a7a13532cae).
 
 ## 🚀 Featured open-source projects
 
@@ -50,6 +52,10 @@ Open-source Dots & Boxes platform featuring matchmaking, WebSockets, server-auth
 ### 🤖 Agentic engineering
 
 Structured AI-assisted software delivery using specialised agent roles, issue triage, implementation, independent code reviews, automated quality gates and cloud operations. See the public [agentic engineering case study](portfolio/agentic-engineering.md) for the approach and limitations.
+
+### Earlier work
+
+My public repositories trace the path from a [VB.NET repair-shop management project](https://github.com/DhananjayThomble/ElectronicsRepairShopManagement) to a [Kotlin GitHub repository manager](https://github.com/DhananjayThomble/GitRepo-Manager) and a [Node.js weather API](https://github.com/DhananjayThomble/Weather-API).
 
 ## 💻 Tech stack
 
@@ -83,11 +89,10 @@ Structured AI-assisted software delivery using specialised agent roles, issue tr
 
 [![Public GitHub engineering activity](assets/github-activity.svg)](https://github.com/pulls?q=is%3Apr+author%3ADhananjayThomble+is%3Apublic)
 
-<a href="https://github.com/DhananjayThomble?tab=repositories">
-  <img alt="Most used languages in indexed repositories" width="48%" src="https://github-readme-sand.vercel.app/api/top-langs/?username=DhananjayThomble&amp;theme=github_dark&amp;hide_border=false&amp;layout=compact&amp;hide=CSS,HTML,Blade" />
-</a>
+[![Public repository language counts](assets/repository-languages.svg)](https://github.com/search?q=user%3ADhananjayThomble+is%3Apublic+fork%3Afalse&type=repositories)
+
 <a href="https://github.com/DhananjayThomble#contribution-activity">
-  <img alt="GitHub contribution streak" width="48%" src="https://streak-stats.demolab.com/?user=DhananjayThomble&amp;theme=github-dark-blue&amp;hide_border=false" />
+  <img alt="GitHub contribution streak" width="490" src="https://streak-stats.demolab.com/?user=DhananjayThomble&amp;theme=github-dark-blue&amp;hide_border=false" />
 </a>
 
 [![Pull requests](https://img.shields.io/badge/Explore_Pull_Requests-8250DF?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+author%3ADhananjayThomble)
@@ -96,7 +101,7 @@ Structured AI-assisted software delivery using specialised agent roles, issue tr
 
 </div>
 
-*The activity card is a dated snapshot of public GitHub search results. Language and streak cards are provided by external services and may omit private activity. See the native contribution graph for commit history.*
+*The activity card is a dated snapshot of public GitHub search results. The language chart counts repositories by primary language. The streak card uses an external service. See the native contribution graph for commit history.*
 
 ## 🏆 GitHub achievements
 
@@ -116,8 +121,8 @@ Structured AI-assisted software delivery using specialised agent roles, issue tr
 [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/10967683)
 [![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=flat-square&logo=hashnode&logoColor=white)](https://codechamp.hashnode.dev)
 [![X / Twitter](https://img.shields.io/badge/X%20%2F%20Twitter-111111?style=flat-square&logo=x&logoColor=white)](https://twitter.com/dhananjay_t97)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/dhananjaythomble)
-[![Quora](https://img.shields.io/badge/Quora-B92B27?style=flat-square&logo=quora&logoColor=white)](https://quora.com/profile/Dhananjay-Thomble)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/dhananjaythomble)
+[![Quora](https://img.shields.io/badge/Quora-B92B27?style=flat-square&logo=quora&logoColor=white)](https://www.quora.com/profile/Dhananjay-Thomble)
 [![Replit](https://img.shields.io/badge/Replit-F26207?style=flat-square&logo=replit&logoColor=white)](https://replit.com/@dhananjayT97)
 
 </div>
