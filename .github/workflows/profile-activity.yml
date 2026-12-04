@@ -1,0 +1,71 @@
+name: Refresh profile activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile-activity.yml']
+permissions:
+  contents: write
+concurrency: profile-activity
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Count public activity and render the card
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime, timezone
+          from pathlib import Path
+          import json
+          import os
+          import subprocess
+
+          owner = os.environ["OWNER"]
+          def count(endpoint, query):
+              result = subprocess.check_output([
+                  "gh", "api", "--method", "GET", f"search/{endpoint}",
+                  "-f", f"q={query}", "-F", "per_page=1",
+              ])
+              data = json.loads(result)
+              if data["incomplete_results"]:
+                  raise RuntimeError("GitHub returned partial results")
+              return int(data["total_count"])
+
+          cards = [
+              ("Public commits¹", count("commits", f"author:{owner} is:public")),
+              ("Pull requests", count("issues", f"author:{owner} is:public is:pr")),
+              ("Merged PRs", count("issues", f"author:{owner} is:public is:pr is:merged")),
+              ("Issues authored", count("issues", f"author:{owner} is:public is:issue")),
+          ]
+          day = datetime.now(timezone.utc).date()
+          colors = ["#ffa657", "#a5d6ff", "#7ee787", "#d2a8ff"]
+          labels = ", ".join(f"{label}: {value}" for label, value in cards)
+          parts = [
+              f'<svg xmlns="http://www.w3.org/2000/svg" width="680" height="170" viewBox="0 0 680 170" role="img"><title>{labels}</title>',
+              '<rect x="1" y="1" width="678" height="168" rx="12" fill="#161b22" stroke="#30363d"/>',
+              '<g font-family="Arial,sans-serif" fill="#e6edf3"><text x="20" y="30" font-size="18" font-weight="bold">GitHub engineering activity</text>',
+              f'<text x="20" y="51" font-size="12">Public GitHub search · {day} UTC</text>',
+          ]
+          for index, (label, value) in enumerate(cards):
+              x = 85 + index * 170
+              parts.extend([
+                  f'<text x="{x}" y="100" text-anchor="middle" fill="{colors[index]}" font-size="30">{value:,}</text>',
+                  f'<text x="{x}" y="124" text-anchor="middle" font-size="14">{label}</text>',
+              ])
+          parts.append('<text x="20" y="153" font-size="11">¹ GitHub commit search covers indexed default branches.</text></g></svg>')
+          Path("assets/github-activity.svg").write_text("\n".join(parts) + "\n")
+          PY
+      - name: Publish successful refresh
+        run: |
+          git add assets/github-activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public GitHub activity card'
+          git push
