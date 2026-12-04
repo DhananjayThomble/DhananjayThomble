@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Dhananjay Thomble 👋</h1>
+<h1 align="center">Dhananjay Thomble · Senior Software Engineer</h1>
 
 <p align="center">
   <strong>Senior Software Engineer · Technical Lead · Open-Source Builder</strong>
@@ -29,7 +29,7 @@ For a scoped engagement, I can build and deploy a first version, take an existin
 
 ## 🚀 Featured open-source projects
 
-### SnapURL — Link management & analytics SaaS
+### [SnapURL](https://app.snapurl.in/) — Self-hostable link management and analytics
 
 Self-hostable SaaS with branded short links, dynamic QR codes, privacy-focused analytics, smart routing, team management, APIs and browser integrations. Designed around modular backend services and multiple deployment profiles.
 
@@ -42,7 +42,7 @@ Featured by GitHub Education as [Community Exchange Maintainer of the Week](http
 [![Case study](https://img.shields.io/badge/Case_study-2563EB?style=flat-square)](portfolio/snapurl.md)
 [![Stars](https://img.shields.io/github/stars/DhananjayThomble/URL-Shortener-App?style=flat-square&logo=github)](https://github.com/DhananjayThomble/URL-Shortener-App/stargazers)
 
-### GridLock — Real-time multiplayer web application
+### [GridLock](https://gridlock.pro/) — Real-time multiplayer Dots & Boxes
 
 Open-source Dots & Boxes platform featuring matchmaking, WebSockets, server-authoritative game logic, player progression, authentication and PWA support.
 
@@ -85,6 +85,12 @@ Structured AI-assisted software delivery using specialised agent roles, issue tr
 
 ## 📊 GitHub activity
 
+[![Dhananjay Thomble’s GitHub statistics, including commits and pull requests](https://github-readme-sand.vercel.app/api?username=DhananjayThomble&show_icons=true)](https://github.com/DhananjayThomble#contribution-activity)
+
+[![Most-used languages by code volume in indexed repositories](https://github-readme-sand.vercel.app/api/top-langs/?username=DhananjayThomble&layout=compact)](https://github.com/DhananjayThomble?tab=repositories)
+
+[![Current and longest GitHub contribution streaks](https://streak-stats.demolab.com/?user=DhananjayThomble)](https://github.com/DhananjayThomble#contribution-activity)
+
 <div align="center">
 
 [![Public GitHub engineering activity](assets/github-activity.svg)](https://github.com/pulls?q=is%3Apr+author%3ADhananjayThomble+is%3Apublic)
@@ -97,9 +103,9 @@ Structured AI-assisted software delivery using specialised agent roles, issue tr
 
 </div>
 
-*The cards show dated public GitHub snapshots. The language chart counts public, non-fork repositories by primary language. The activity card counts public search results. See GitHub’s contribution graph for commit history.*
+*The stats, language mix and streak above are served by external widgets. The repository-hosted cards include their snapshot dates. The language chart counts public, non-fork repositories by primary language. The activity card counts public search results. See GitHub’s contribution graph for commit history.*
 
-## 🏆 GitHub achievements
+## 🏆 GitHub trophies and milestones
 
 <div align="center">
 
@@ -122,6 +128,16 @@ Structured AI-assisted software delivery using specialised agent roles, issue tr
 [![Replit](https://img.shields.io/badge/Replit-F26207?style=flat-square&logo=replit&logoColor=white)](https://replit.com/@dhananjayT97)
 
 </div>
+
+<details>
+<summary>Developer quote and a little debugging humour</summary>
+
+![Rotating developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+**Local build:** All tests passed.  
+**Production:** Lovely. What time zone was that in?
+
+</details>
 
 ## 🎯 Engineering interests
 
