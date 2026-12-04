@@ -19,7 +19,7 @@
 
 ## What I work on
 
-At OneGreenDiary, I lead engineering work on ClassJuggler and RisePOS. On ClassJuggler, I designed the roadmap from PHP and SOAP to NestJS and React on AWS. The migration is in progress, alongside maintenance of the existing platform. On RisePOS, I coordinate changes across the Angular web app, Android clients and Node.js backend, including kitchen order tickets and e-commerce integrations.
+At OneGreenDiary, I designed the roadmap for moving a live SaaS platform from PHP and SOAP to NestJS and React on AWS. The migration is underway, and my team continues to maintain the existing platform. I also coordinate releases for a point-of-sale product, where an order can touch the Android client, Angular dashboard and Node.js backend.
 
 I also help engineers use AI for implementation and pull-request review. The part I own as a lead is deciding what should change, what evidence the reviewer needs, and when a change is ready to ship.
 
@@ -52,10 +52,6 @@ Open-source Dots & Boxes platform featuring matchmaking, WebSockets, server-auth
 ### 🤖 Agentic engineering
 
 Structured AI-assisted software delivery using specialised agent roles, issue triage, implementation, independent code reviews, automated quality gates and cloud operations. See the public [agentic engineering case study](portfolio/agentic-engineering.md) for the approach and limitations.
-
-### Earlier work
-
-My public repositories trace the path from a [VB.NET repair-shop management project](https://github.com/DhananjayThomble/ElectronicsRepairShopManagement) to a [Kotlin GitHub repository manager](https://github.com/DhananjayThomble/GitRepo-Manager) and a [Node.js weather API](https://github.com/DhananjayThomble/Weather-API).
 
 ## 💻 Tech stack
 
