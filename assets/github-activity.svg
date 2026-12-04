@@ -1,4 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="180" viewBox="0 0 680 180" role="img" aria-label="Public GitHub engineering activity: 779 pull requests, 713 merged pull requests, 608 issues authored">
-<rect x="1" y="1" width="678" height="178" rx="12" fill="#161b22" stroke="#30363d"/>
-<g font-family="system-ui,Segoe UI,Arial,sans-serif"><text x="22" y="31" font-size="17" font-weight="700" fill="#f0f6fc">GitHub engineering activity</text><text x="22" y="51" font-size="12" fill="#b1bac4">Public GitHub search · snapshot 2026-12-03</text>
-<g text-anchor="middle"><text x="120" y="101" font-size="32" font-weight="700" fill="#a5d6ff">779</text><text x="120" y="124" font-size="13" fill="#e6edf3">Pull requests</text><text x="340" y="101" font-size="32" font-weight="700" fill="#7ee787">713</text><text x="340" y="124" font-size="13" fill="#e6edf3">Merged PRs</text><text x="560" y="101" font-size="32" font-weight="700" fill="#d2a8ff">608</text><text x="560" y="124" font-size="13" fill="#e6edf3">Issues authored</text></g><path d="M230 72V132M450 72V132" stroke="#30363d"/><text x="22" y="157" font-size="11" fill="#b1bac4">Public results only · see the contribution graph for commit and activity history.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="170" viewBox="0 0 680 170" role="img"><title>Public commits¹: 1420, Pull requests: 779, Merged PRs: 713, Issues authored: 608</title>
+<rect x="1" y="1" width="678" height="168" rx="12" fill="#161b22" stroke="#30363d"/>
+<g font-family="Arial,sans-serif" fill="#e6edf3"><text x="20" y="30" font-size="18" font-weight="bold">GitHub engineering activity</text>
+<text x="20" y="51" font-size="12">Public GitHub search · 2026-12-04 UTC</text>
+<text x="85" y="100" text-anchor="middle" fill="#ffa657" font-size="30">1,420</text>
+<text x="85" y="124" text-anchor="middle" font-size="14">Public commits¹</text>
+<text x="255" y="100" text-anchor="middle" fill="#a5d6ff" font-size="30">779</text>
+<text x="255" y="124" text-anchor="middle" font-size="14">Pull requests</text>
+<text x="425" y="100" text-anchor="middle" fill="#7ee787" font-size="30">713</text>
+<text x="425" y="124" text-anchor="middle" font-size="14">Merged PRs</text>
+<text x="595" y="100" text-anchor="middle" fill="#d2a8ff" font-size="30">608</text>
+<text x="595" y="124" text-anchor="middle" font-size="14">Issues authored</text>
+<text x="20" y="153" font-size="11">¹ GitHub commit search covers indexed default branches.</text></g></svg>
